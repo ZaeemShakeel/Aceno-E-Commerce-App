@@ -28,10 +28,9 @@ function Footer() {
   ];
 
   return (
-    <footer className="bg-neutral-100">
+    <footer className="bg-neutral-100 mt-10 ">
       <div className="max-w-7xl mx-auto px-6 py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
-          {/* Contact Section */}
           <div>
             <h6 className="mb-4 font-semibold uppercase">Contact</h6>
             <p className="mb-4 flex items-center gap-2">
@@ -47,7 +46,6 @@ function Footer() {
             </p>
           </div>
 
-          {/* Dynamic Links */}
           {footerData.map((section, index) => (
             <div key={index}>
               <h6 className="mb-4 font-semibold uppercase">{section.title}</h6>
@@ -66,7 +64,6 @@ function Footer() {
         </div>
       </div>
 
-      {/* Bottom Bar */}
       <div className="border-t border-neutral-300">
         <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <img src={paymentLogo} alt="payments" className="w-40" />

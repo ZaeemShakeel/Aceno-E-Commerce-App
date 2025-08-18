@@ -8,7 +8,10 @@ function Home() {
   return (
     <>
       <Hero />
-      <TrendingProduct />
+      <TrendingProduct
+        title="Trending Products"
+        para="Here’s some of our most popular products people are in love with."
+      />
       <Banner />
       <Categories />
     </>

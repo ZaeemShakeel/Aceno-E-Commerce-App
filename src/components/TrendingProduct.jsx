@@ -7,7 +7,7 @@ import {
   selectError,
 } from "../features/productSlice.js";
 
-function TrendingProduct() {
+function TrendingProduct({ title, para }) {
   const dispatch = useDispatch();
   const products = useSelector(selectProducts);
   const loading = useSelector(selectLoading);
@@ -20,10 +20,10 @@ function TrendingProduct() {
   return (
     <section className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <h1 className="font-bold text-2xl sm:text-3xl md:text-4xl text-center mt-8">
-        Trending Products
+        {title}
       </h1>
       <p className="font-light text-base sm:text-lg text-center max-w-2xl mx-auto mt-2">
-        Here’s some of our most popular products people are in love with.
+        {para}
       </p>
 
       {loading && (
@@ -76,14 +76,14 @@ function TrendingProduct() {
               </div>
 
               <div className="mt-auto flex items-center justify-between">
-                <span className="text-lg sm:text-xl font-bold text-gray-900">
+                <span className="text-lg sm:text-xl md:text-xl lg:text-lg xl:text-2xl font-bold text-gray-900">
                   ${product.price}
-                </span>
+                </span>{" "}
                 <button
                   onClick={() => console.log("Add to cart:", product.id)}
-                  className="text-white bg-gray-900 hover:bg-cyan-950 px-3 py-1.5 rounded-lg text-sm sm:text-base transition-colors"
+                  className="text-white bg-gray-900 hover:bg-white hover:text-black hover:outline p-2 rounded-lg text-sm sm:text-base transition-colors cursor-pointer"
                 >
-                  Add to cart
+                  <i className="fa-solid fa-cart-shopping text-lg"></i>
                 </button>
               </div>
             </div>

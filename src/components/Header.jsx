@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <header className="flex flex-wrap justify-between items-center py-4 px-6 md:px-10">
+    <header className="flex flex-wrap justify-between items-center py-4 px-6 md:px-10 mt-5">
       <nav className="w-full md:w-1/3 flex justify-center md:justify-start gap-6 items-center text-sm md:text-base mb-4 md:mb-0">
         <Link to="/" className="hover:text-gray-600">
           Home

@@ -10,7 +10,7 @@ function Hero() {
       <img
         src={heromain}
         alt="clothe picture"
-        className="w-full lg:w-1/2 h-64 md:h-[500px] lg:h-[700px] object-cover rounded-2xl"
+        className="w-full lg:w-1/2 h-64 md:h-[500px] lg:h-[800px] object-cover rounded-2xl"
       />
 
       <div className="w-full lg:w-1/2 flex flex-col gap-4">
